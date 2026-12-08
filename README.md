@@ -1,4 +1,14 @@
-# AI Engineering Company Project — Student Template
+# TrackFlow engineering submissions
+
+TrackFlow is a 4Geeks logistics case study for a last-mile delivery and warehouse company. I built a supplier directory and an incident file analyzer, and documented the backend architecture. The [integrated project](https://github.com/leelaamaj/ai-engineering-company-project-monorepo) brings the work together. This repository keeps the individual submissions on feature branches.
+
+| Submission | What to review |
+| --- | --- |
+| [Supplier directory](https://github.com/leelaamaj/trackflow-4geeks-submission/tree/feature/supplier-directory/services/api) | Supplier API, seed data, tests, and a [filterable back-office directory](https://github.com/leelaamaj/trackflow-4geeks-submission/tree/feature/supplier-directory/uis/backoffice/suppliers). |
+| [Incident file analyzer](https://github.com/leelaamaj/trackflow-4geeks-submission/tree/feature/incident-file-analyzer/packages/incident_analysis) | Shared analysis code used by the CLI and API, with a [sample incident CSV](https://github.com/leelaamaj/trackflow-4geeks-submission/blob/feature/incident-file-analyzer/scripts/incidents-trackflow.csv). |
+| [Backend architecture proposal](https://github.com/leelaamaj/trackflow-4geeks-submission/blob/feature/backend-architecture-proposal/docs/ARCHITECTURE_PROPOSAL.md) | The design document for the backend. |
+
+## Original 4Geeks template guide
 
 [![4Geeks Academy](https://img.shields.io/badge/4Geeks-Academy-blue)](https://4geeksacademy.com)
 [![AI Engineering](https://img.shields.io/badge/track-AI%20Engineering-green)](https://4geeksacademy.com/es/programas-de-carrera/ingenieria-ia)
